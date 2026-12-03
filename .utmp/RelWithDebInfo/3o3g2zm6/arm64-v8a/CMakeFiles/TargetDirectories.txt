@@ -1,0 +1,5 @@
+C:/Users/Parth Khadiwala/.gemini/antigravity/scratch/ARInteriorDesigner/.utmp/RelWithDebInfo/3o3g2zm6/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Parth Khadiwala/.gemini/antigravity/scratch/ARInteriorDesigner/.utmp/RelWithDebInfo/3o3g2zm6/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/Parth Khadiwala/.gemini/antigravity/scratch/ARInteriorDesigner/.utmp/RelWithDebInfo/3o3g2zm6/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+C:/Users/Parth Khadiwala/.gemini/antigravity/scratch/ARInteriorDesigner/.utmp/RelWithDebInfo/3o3g2zm6/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+C:/Users/Parth Khadiwala/.gemini/antigravity/scratch/ARInteriorDesigner/.utmp/RelWithDebInfo/3o3g2zm6/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

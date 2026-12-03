@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3bfa77460b00ef4aa0d1e211770c8a0, type: 3}
+  m_Name: FurnitureCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::ARInteriorDesigner.FurnitureCatalog
+  items:
+  - id: nordic_sofa
+    displayName: Nordic 3-Seater Sofa
+    category: 1
+    styleTag: Scandinavian
+    dimensionsMeters: {x: 2.1, y: 0.9, z: 0.82}
+    prefab: {fileID: 2101331817632615524, guid: 928e172a70ad63d4181d287414d60a46, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.22, g: 0.74, b: 0.97, a: 1}
+  - id: velvet_armchair
+    displayName: Emerald Velvet Armchair
+    category: 1
+    styleTag: Mid-Century
+    dimensionsMeters: {x: 0.84, y: 0.82, z: 0.8}
+    prefab: {fileID: 3582504370660819742, guid: 8b55f14ce1efa9d4a985e326f73a75b3, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.06, g: 0.73, b: 0.51, a: 1}
+  - id: oak_coffee_table
+    displayName: Oak Coffee Table
+    category: 2
+    styleTag: Minimalist
+    dimensionsMeters: {x: 1.2, y: 0.65, z: 0.44}
+    prefab: {fileID: 6221528728941681602, guid: 536aeb32f90dd1e418ff4312d0da4961, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.85, g: 0.62, b: 0.35, a: 1}
+  - id: dining_set
+    displayName: Dining Table & Chairs
+    category: 2
+    styleTag: Contemporary
+    dimensionsMeters: {x: 1.7, y: 1.15, z: 0.76}
+    prefab: {fileID: 979406757979684682, guid: 2a2f7f3d145b9184382a4cc7cf85e25b, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.62, g: 0.46, b: 0.33, a: 1}
+  - id: platform_bed
+    displayName: Platform Double Bed
+    category: 3
+    styleTag: Modern Cozy
+    dimensionsMeters: {x: 1.68, y: 2.12, z: 1.05}
+    prefab: {fileID: 7940712550125664186, guid: c858024e8b245764c98c398c82430543, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.58, g: 0.69, b: 0.61, a: 1}
+  - id: minimal_wardrobe
+    displayName: Oak & Brass Wardrobe
+    category: 4
+    styleTag: Japandi
+    dimensionsMeters: {x: 1.2, y: 0.58, z: 2.05}
+    prefab: {fileID: 4521742121866662212, guid: a5c37604eab25a749b4641c857067e0f, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.76, g: 0.58, b: 0.4, a: 1}
+  - id: arc_floor_lamp
+    displayName: Brass Arc Floor Lamp
+    category: 5
+    styleTag: Modern Brass
+    dimensionsMeters: {x: 0.46, y: 0.65, z: 1.82}
+    prefab: {fileID: 1088756919653238423, guid: 9e2ec691d90ae4340a7a65c467b0e914, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.95, g: 0.76, b: 0.32, a: 1}
+  - id: monstera_planter
+    displayName: Potted Monstera Plant
+    category: 5
+    styleTag: Botanical
+    dimensionsMeters: {x: 0.58, y: 0.58, z: 0.96}
+    prefab: {fileID: 6967402243413453439, guid: d98fd0db9ddcdd141afa904a96e9d4f5, type: 3}
+    thumbnail: {fileID: 0}
+    accentColor: {r: 0.18, g: 0.64, b: 0.36, a: 1}

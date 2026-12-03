@@ -1,0 +1,1 @@
+C:\Users\Parth Khadiwala\.gemini\antigravity\scratch\ARInteriorDesigner\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\3o3g2zm6\obj\arm64-v8a
